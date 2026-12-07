@@ -1,0 +1,5 @@
+Copyright (c) 2026 Niesamowity Maciej Witaliński. All rights reserved.
+
+All rights to the source code, documentation, and any associated assets contained within this repository are exclusively proprietary to Niesamowity Maciej Witaliński.
+
+Any unauthorized copying, modification, distribution, sublicensing, reverse engineering, or any other use of these materials, via any medium, without the express prior written consent of the owner is strictly prohibited.

@@ -1,0 +1,8 @@
+.godot/
+tools/Godot_v*
+tools/godot
+art/raw/
+*.tmp
+.venv-art/
+build/
+__pycache__/
